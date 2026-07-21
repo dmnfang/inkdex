@@ -1,0 +1,152 @@
+.mobile-account {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow-y: auto;
+  background: var(--color-white);
+  min-height: 100%;
+}
+
+.mobile-account-section {
+  padding: 20px 16px;
+  background: var(--color-white);
+}
+
+.mobile-account-divider {
+  height: 1px;
+  background: var(--color-border);
+}
+
+.mobile-account-user {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.mobile-account-avatar {
+  width: 48px;
+  height: 48px;
+  background: var(--press);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-white);
+  flex-shrink: 0;
+}
+
+.mobile-account-user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.mobile-account-name {
+  font-family: var(--slab);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.mobile-account-email {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.mobile-account-toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mobile-account-toggle-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.mobile-account-plan-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.mobile-account-plan-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.mobile-account-plan-badge {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+}
+
+.mobile-account-usage {
+  margin-bottom: 16px;
+}
+
+.mobile-account-upgrade-btn {
+  width: 100%;
+  height: 44px;
+  background: var(--press);
+  color: var(--color-white);
+  border: none;
+  border-radius: var(--radius-xs);
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.1s;
+}
+
+.mobile-account-upgrade-btn:hover { opacity: 0.88; }
+
+.mobile-account-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mobile-account-signout-btn {
+  width: 100%;
+  height: 44px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  cursor: pointer;
+  transition: background 0.1s;
+}
+
+.mobile-account-signout-btn:hover { background: var(--color-card); }
+
+.mobile-account-delete-btn {
+  background: transparent;
+  border: none;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  text-align: center;
+  padding: 4px;
+  transition: color 0.1s;
+}
+
+.mobile-account-delete-btn:hover { color: var(--press); }

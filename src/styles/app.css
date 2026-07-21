@@ -1,0 +1,36 @@
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.app-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.app-main {
+  flex: 1;
+  overflow-y: auto;
+  background: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+}
+
+.mobile-only { display: none; }
+.desktop-only { display: flex; flex-direction: column; flex: 1; overflow: hidden; }
+
+@media (max-width: 768px) {
+  .app-body { flex-direction: column; }
+  .app-main { padding-bottom: 0; }
+  .mobile-only { 
+    display: flex; 
+    flex-direction: column; 
+    flex: 1; 
+    overflow: hidden;
+    padding-bottom: 56px;
+  }
+  .desktop-only { display: none; }
+}
